@@ -14,29 +14,48 @@
 <body>
     <div>
         <!-- ============================================================HEADER============================================================ -->
-        <header>
-            <div class="navbar">
-                <div class="nav-wrapper">
-                    <div class="nav-left">
-                        <img src="assets/navlogo.png">
+        <div class="navbar">
+            <div class="nav-wrapper">
+                <div class="nav-left">
+                    <img src="assets/navlogo.png">
+                </div>
+
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <div class="list-items toggle-class" id="list-items-id">
+                    <ul>
+                        <li class="nav-home">Home</li>
+                        <li>Services</li>
+                        <li>Pricing</li>
+                        <li>Contact Us</li>
+                    </ul>
+                    <div class="toggle-nav-button">
+                        <button id="toggle-button-1"><img src="assets/cursor.png">Get Quote</button>
+                        <button id="toggle-button-2"><img src="assets/navcall.png">Book a Call</button>
                     </div>
+                </div>
 
-                    <div class="nav-right">
-                        <ul>
-                            <li class="nav-home">Home</li>
-                            <li>Services</li>
-                            <li>Pricing</li>
-                            <li>Contact Us</li>
-                        </ul>
+                <div class="nav-right">
+                    <ul>
+                        <li class="nav-home">Home</li>
+                        <li>Services</li>
+                        <li>Pricing</li>
+                        <li>Contact Us</li>
+                    </ul>
 
-                        <div class="nav-buttons">
-                            <button class="nav-button-1"><img src="assets/cursor.png">Get Quote</button>
-                            <button class="nav-button-2"><img src="assets/navcall.png">Book a Call</button>
-                        </div>
+                    <div class="nav-buttons">
+                        <button class="nav-button-1"><img src="assets/cursor.png">Get Quote</button>
+                        <button class="nav-button-2"><img src="assets/navcall.png">Book a Call</button>
                     </div>
                 </div>
             </div>
+        </div>
 
+        <header>
             <div class="hero">
                 <div class="hero-wrapper">
                     <div class="hero-upper">
@@ -227,7 +246,7 @@
                                     subscription required. Just request a fix and we’ll handle the rest.</p>
                                 <button>Get the Fix</button>
                             </div>
-                            <div>
+                            <div class="service-bottom-imgsection">
                                 <img src="assets/serviceimg3.png" class="service-img-3">
                             </div>
                         </div>
@@ -500,51 +519,53 @@
                     </div>
 
                     <div class="testimonial-second-lower">
-                        <div class="test-second-lower1">
-                            <div class="test-about1">
-                                <img src="assets/result7.png">
-                                <p>Reliable, fast, and invisible. WP AgencyCare delivers quality WordPress support
-                                    without client detection seamless partnership.</p>
+                        <div class="testimonial-second-lower-wrapper">
+                            <div class="test-second-lower1">
+                                <div class="test-about1">
+                                    <img src="assets/result7.png">
+                                    <p>Reliable, fast, and invisible. WP AgencyCare delivers quality WordPress support
+                                        without client detection seamless partnership.</p>
+                                </div>
+                                <div class="test-about2">
+                                    <img src="assets/testimg2.png">
+                                    <span>James Thomas</span>
+                                </div>
                             </div>
-                            <div class="test-about2">
-                                <img src="assets/testimg2.png">
-                                <span>James Thomas</span>
-                            </div>
-                        </div>
 
-                        <div class="test-second-lower1">
-                            <div class="test-about1">
-                                <img src="assets/result7.png">
-                                <p>Exceptional service! Their white-label development helps us scale fast without
-                                    sacrificing quality or brand trust.</p>
+                            <div class="test-second-lower1">
+                                <div class="test-about1">
+                                    <img src="assets/result7.png">
+                                    <p>Exceptional service! Their white-label development helps us scale fast without
+                                        sacrificing quality or brand trust.</p>
+                                </div>
+                                <div class="test-about2">
+                                    <img src="assets/testimg3.png">
+                                    <span>Emily Roger</span>
+                                </div>
                             </div>
-                            <div class="test-about2">
-                                <img src="assets/testimg3.png">
-                                <span>Emily Roger</span>
-                            </div>
-                        </div>
 
-                        <div class="test-second-lower1">
-                            <div class="test-about1">
-                                <img src="assets/result7.png">
-                                <p>Reliable, fast, and invisible. WP AgencyCare delivers quality WordPress support
-                                    without client detection seamless partnership.</p>
+                            <div class="test-second-lower1">
+                                <div class="test-about1">
+                                    <img src="assets/result7.png">
+                                    <p>Reliable, fast, and invisible. WP AgencyCare delivers quality WordPress support
+                                        without client detection seamless partnership.</p>
+                                </div>
+                                <div class="test-about2">
+                                    <img src="assets/testimg2.png">
+                                    <span>James Thomas</span>
+                                </div>
                             </div>
-                            <div class="test-about2">
-                                <img src="assets/testimg2.png">
-                                <span>James Thomas</span>
-                            </div>
-                        </div>
 
-                        <div class="test-second-lower1">
-                            <div class="test-about1">
-                                <img src="assets/result7.png">
-                                <p>Exceptional service! Their white-label development helps us scale fast without
-                                    sacrificing quality or brand trust.</p>
-                            </div>
-                            <div class="test-about2">
-                                <img src="assets/testimg3.png">
-                                <span>Emily Roger</span>
+                            <div class="test-second-lower1">
+                                <div class="test-about1">
+                                    <img src="assets/result7.png">
+                                    <p>Exceptional service! Their white-label development helps us scale fast without
+                                        sacrificing quality or brand trust.</p>
+                                </div>
+                                <div class="test-about2">
+                                    <img src="assets/testimg3.png">
+                                    <span>Emily Roger</span>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -553,35 +574,37 @@
                 <!-- ====================TESTIMONIAL-THIRD=================== -->
                 <div class="testimonial-third">
                     <div class="testimonial-third-left">
-                        <h1>Why Choose WP Agency Care<br> as Your White Label Partner</h1>
+                        <div class="testimonial-third-left-wrapper">
+                            <h1>Why Choose WP Agency Care<br> as Your White Label Partner</h1>
 
-                        <div class="test-third-infos">
-                            <div class="test-third-infofirst">
-                                <div class="test-third-1st">
-                                    <p>25+</p>
-                                    <span>Projects Completed</span>
+                            <div class="test-third-infos">
+                                <div class="test-third-infofirst">
+                                    <div class="test-third-1st">
+                                        <p>25+</p>
+                                        <span>Projects Completed</span>
+                                    </div>
+
+                                    <div class="test-third-1st">
+                                        <p>60+</p>
+                                        <span>Websites Under Management</span>
+                                    </div>
                                 </div>
 
-                                <div class="test-third-1st">
-                                    <p>60+</p>
-                                    <span>Websites Under Management</span>
+                                <div class="test-third-infosecond">
+                                    <div class="test-third-1st">
+                                        <p>13+</p>
+                                        <span>Experienced Developers</span>
+                                    </div>
+
+                                    <div class="test-third-1st">
+                                        <p>92%</p>
+                                        <span>Client REtention Rate</span>
+                                    </div>
                                 </div>
                             </div>
 
-                            <div class="test-third-infosecond">
-                                <div class="test-third-1st">
-                                    <p>13+</p>
-                                    <span>Experienced Developers</span>
-                                </div>
-
-                                <div class="test-third-1st">
-                                    <p>92%</p>
-                                    <span>Client REtention Rate</span>
-                                </div>
-                            </div>
+                            <button>Book a Call</button>
                         </div>
-
-                        <button>Book a Call</button>
                     </div>
 
                     <div class="testimonial-third-right">
@@ -634,13 +657,14 @@
                                 </div>
 
                                 <div class="test-form2">
-                                    <div class="test-form1">
+                                    <div class="test-form1" id="email">
                                         <label for="email">Email</label>
                                         <input type="email" id="email" name="email" placeholder="hello@pagecycare.com">
                                     </div>
-                                    <div class="test-form1">
+                                    <div class="test-form1" id="phone">
                                         <label for="phone">Phone Number</label>
-                                        <input class="form-input" type="tel" id="phone" name="phone" placeholder="+91 99099 99099">
+                                        <input class="form-input" type="tel" id="phone" name="phone"
+                                            placeholder="+91 99099 99099">
                                     </div>
                                 </div>
 
@@ -654,13 +678,14 @@
 
                                 <div class="test-form1">
                                     <label for="message">Message</label>
-                                    <textarea id="message" name="message" placeholder="e.g. I need help with ongoing maintenance, a new site build, or fixing a current issue"></textarea>
+                                    <textarea id="message" name="message"
+                                        placeholder="e.g. I need help with ongoing maintenance, a new site build, or fixing a current issue"></textarea>
                                 </div>
 
-                                <div class="test-form3"> 
+                                <div class="test-form3">
                                     <div class="form-robot">
                                         <input type="checkbox" id="department" name="department">
-                                        <label for="checkbox">i'm not a a robot</label>
+                                        <label for="checkbox">i'm not a robot</label>
                                     </div>
                                     <div>
                                         <img src="assets/captcha.png">
@@ -689,7 +714,8 @@
                             <img src="assets/stars2.png">
                         </div>
                         <h1>Frequently Asked Questions</h1>
-                        <p class="faq-top-p1">Everything you need to know about how our white-label WordPress<br> development works clear, simple, and upfront.</p>
+                        <p class="faq-top-p1">Everything you need to know about how our white-label WordPress<br>
+                            development works clear, simple, and upfront.</p>
                     </div>
                 </div>
 
@@ -710,7 +736,8 @@
                         <div class="faq-card-1">
                             <div class="faq-card-info">
                                 <h4>Q2. How does white-labeling work?</h4>
-                                <p>We deliver WordPress services under your brand using your logo on reports, messages, and materials, so clients never know we’re involved.</p>
+                                <p>We deliver WordPress services under your brand using your logo on reports, messages,
+                                    and materials, so clients never know we’re involved.</p>
                             </div>
                             <div class="faq-card-img">
                                 <img src="assets/faq.png">
@@ -823,7 +850,8 @@
                     <div class="footer-first-wrapper">
                         <p><span>Limited Time:</span> 60% Off Your First 3 Month</p>
                         <h1>Ready to Scale Your Agency?</h1>
-                        <p>Join 40+ agencies who have transformed their business with our white-label WordPress services.</p>
+                        <p>Join 40+ agencies who have transformed their business with our white-label WordPress
+                            services.</p>
                         <div class="footer-button-grp">
                             <button class="footer-btn1">Contact Us</button>
                             <p>or</p>
@@ -842,7 +870,8 @@
                         <div class="footer-second-left">
                             <div class="footer-second-left-wrapper">
                                 <img src="assets/navlogo.png">
-                                <p>Your dedicated white-label WordPress partner helping agencies scale without the overhead.</p>
+                                <p>Your dedicated white-label WordPress partner helping agencies scale without the
+                                    overhead.</p>
                                 <div class="footer-socialmedia">
                                     <img src="assets/social1.png">
                                     <img src="assets/social2.png">
@@ -875,13 +904,15 @@
                                 <div class="footer-2nd-lower">
                                     <p><img src="assets/navcall.png">+91 97129 12985</p>
                                     <p><img src="assets/mail.png">hello@wpagencycare.com</p>
-                                    <p><img src="assets/address.png">A-501, Kalp Business Park, Near Kia Showroom, Sardar Patel Ring Road, Nikol, Ahmedabad, Gujarat 382350</p>
+                                    <p><img src="assets/address.png">A-501, Kalp Business Park, Near Kia Showroom,
+                                        Sardar Patel Ring Road, Nikol, Ahmedabad, Gujarat 382350</p>
                                 </div>
                             </div>
 
                             <div class="footer-3rd">
                                 <p class="footer-3rd-p1">Lets stay in touch</p>
-                                <p class="footer-3rd-p2">Join our newsletter for agency tips, WordPress insights, and smart white-label growth strategies.</p>
+                                <p class="footer-3rd-p2">Join our newsletter for agency tips, WordPress insights, and
+                                    smart white-label growth strategies.</p>
                                 <div class="footer-form">
                                     <input type="email" placeholder="Enter Email" class="footer-email" required>
                                     <input type="submit" value="Subscribe" class="footer-submit">
@@ -896,7 +927,8 @@
                         <hr>
                     </div>
                     <div class="footer-end">
-                        <p class="footer-end-left">2025 © WP Agency Care | All Rights Reserved | Designed By WP Agency Care</p>
+                        <p class="footer-end-left">2025 © WP Agency Care | All Rights Reserved | Designed By WP Agency
+                            Care</p>
                         <p class="footer-end-right">Privacy Policy | Terms & Conditions</p>
                     </div>
                 </div>
@@ -904,6 +936,14 @@
             </div>
         </div>
 
+        <script>
+            const hamburger = document.getElementById('hamburger');
+            const listItems = document.getElementById('list-items-id');
+            
+            hamburger.addEventListener('click', () => {
+                listItems.classList.toggle('toggle-class');
+            });
+        </script>
 
     </div>
 </body>
